@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shared location registry · Portfolio · Tarun Uniyal</title>
+<meta name="description" content="A shared location registry that gives operational products stable references to the same physical places.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="mark" href="index.html" aria-label="Tarun Uniyal, home"><img src="assets/logo-mark.png" alt="TU monogram"></a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" aria-current="page">Portfolio</a>
+    <a href="about.html">About</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap case-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="portfolio.html#work">Portfolio</a> / <span aria-current="page">01 Shared location registry</span></nav>
+  <div class="hero" style="padding-top:40px">
+    <div><h1 class="page">Define a place once. Use it everywhere.</h1><p class="lede">I defined the shared registry underneath booking, tournaments, ticketing and athlete management. Each product reads the same places by ID, so a court does not acquire a new identity every time a team needs it.</p></div>
+    <div class="panel sand"><img src="assets/ill-venue.svg" alt="Nested places show how facilities and zones belong within the shared location hierarchy." width="400" height="260"></div>
+  </div>
+  <dl class="glance"><div><dt>For</dt><dd>Department administrators, facility managers and product teams</dd></div><div><dt>Problem</dt><dd>Places duplicated across products and spreadsheets</dd></div><div><dt>My role</dt><dd>Defined the shared base and its ownership rules</dd></div></dl>
+  <div class="nums case-numbers" style="--count:4" aria-label="Registry principles"><div><div class="v">Shared IDs</div><div class="l">References across products</div></div><div><div class="v">Map</div><div class="l">Geographic view</div></div><div><div class="v">Disable</div><div class="l">Preserve history</div></div><div><div class="v">Scoped</div><div class="l">Access per module</div></div></div>
+  <section aria-labelledby="first-release"><div class="sec-head"><h2 id="first-release">The foundation comes first by dependency.</h2></div>
+    <table class="t"><caption class="sr-only">First-release scope and subsequent choices</caption><tbody><tr><th scope="row">Considered</th><td>The location hierarchy, common zones, map view and editing, module controls, scoped access and seat maps.</td></tr><tr class="mvp"><th scope="row">First release</th><td>Create and update the hierarchy, view places on a map, control which modules are enabled at a venue, and scope access to the places a person manages.</td></tr><tr><th scope="row">Cut or deferred</th><td>Editing from the map, polygon tools and seat maps. Lists handled the first operational loop.</td></tr><tr><th scope="row">Next</th><td>Map-based editing and polygon tools; a visual floor-plan builder remains in backlog.</td></tr><tr><th scope="row">Later</th><td>Capacity modelling, layout versioning, asset ownership and retention rules.</td></tr><tr><th scope="row">Override</th><td>None recorded. The other products needed a shared place to attach their work.</td></tr></tbody></table>
+  </section>
+  <section aria-labelledby="growth"><div class="sec-head"><h2 id="growth">How it grew.</h2></div>
+    <ul class="rows"><li><span class="k">Define the hierarchy</span><span>Project → cluster → venue → facility → zone. Common zones hold shared infrastructure such as parking or medical areas.</span></li><li><span class="k">Reuse the reference</span><span>Booking, tournaments, ticketing and athlete management read the registry. Their own records point to stable place IDs.</span></li><li><span class="k">Widen the interface</span><span>The map provides the geographic view. Further editing and layout work follows the same records rather than creating a second registry.</span></li></ul>
+  </section>
+  <section aria-labelledby="decisions"><div class="sec-head"><h2 id="decisions">The calls that shaped the product.</h2></div>
+    <div class="case-decisions"><div class="split"><div class="eyebrow">Ownership</div><div><h3>Geography belongs here. Booking rules do not.</h3><p>I corrected early drafts that pulled price and capacity from the registry. Booking owns its price, capacity and availability; the registry supplies physical places, metadata and enable or disable triggers.</p></div></div><div class="split"><div class="eyebrow">History</div><div><h3>Disable a place instead of destroying it.</h3><p>Status changes preserve references and history. Making a place unavailable must reach the products that use it, with an explicit response when bookings or tickets already exist.</p></div></div><div class="split"><div class="eyebrow">Access</div><div><h3>A role stops at its module boundary.</h3><p>A venue-management role grants nothing in booking or ticketing. The same title in another product does not carry the same permissions.</p></div></div><div class="split"><div class="eyebrow">Expansion</div><div><h3>A floor plan would display operational data.</h3><p>The proposed visual builder would let an admin draw zones and a user choose a space from the drawing. It is not built. Availability and price would still come from booking.</p></div></div></div>
+  </section>
+  <section aria-labelledby="research"><div class="sec-head"><h2 id="research">Write the ownership boundary before the interface.</h2></div>
+    <p>The chapter records a correction to the data model and the open impact of disabling a place. These diagrams reconstruct those decisions; they are not screenshots of a research session.</p>
+    <div class="case-figures"><figure style="max-width:400px"><img src="assets/case-registry-ownership.svg" alt="The registry owns place IDs and geography; booking owns price, capacity and availability." loading="lazy"><figcaption><b>Fig. 1</b><span>Chapter-based reconstruction of the ownership boundary between the location registry and booking.</span></figcaption></figure><figure style="max-width:400px"><img src="assets/case-registry-change.svg" alt="A disabled zone reaches each consuming product while its past references remain intact." loading="lazy"><figcaption><b>Fig. 2</b><span>Chapter-based reconstruction of disable propagation, including the unresolved response for tickets already sold.</span></figcaption></figure></div>
+  </section>
+  <section aria-labelledby="outcome"><div class="sec-head"><h2 id="outcome">What is true today.</h2></div>
+    <div class="callout"><b>Today</b><span>The shared hierarchy and map interface are in use, and the operational products read from the registry.</span></div><div class="callout"><b>Planned link</b><span>Games management is an external system with another product owner. It still keeps its own venue and hotel lists; its registry link is planned.</span></div><div class="callout"><b>Open boundary</b><span>Availability ownership still differs across older documents. Capacity modelling and the response to disabling a zone after ticket sales need agreement.</span></div>
+  </section>
+  <section aria-labelledby="reflection"><div class="sec-head"><h2 id="reflection">What I would do differently.</h2></div>
+    <ol class="rows"><li><span class="k">01</span><span>Publish the ownership rule before other teams write their specifications. Older drafts kept the wrong price and capacity dependency alive.</span></li><li><span class="k">02</span><span>Settle naming and availability ownership early. A shared registry cannot help if its consumers use the same words for different things.</span></li><li><span class="k">03</span><span>Bring new products onto the shared base before they create their own venue handling. The marketplace and standalone athlete product are not connected yet.</span></li></ol>
+    <nav class="case-nav" aria-label="More case studies"><span></span><a href="portfolio.html#work">All work</a><a href="case-booking.html">Booking →</a></nav>
+  </section>
+</div><div class="band"><div class="wrap">
+  <img src="assets/logo-mark-light.png" alt="">
+  <h2>Working on something with many moving parts? Let's talk.</h2>
+  <a class="btn" href="mailto:tarununpro@gmail.com">Say hello</a>
+</div></div>
+</main>
+<footer class="site"><div class="wrap">
+  <span>Tarun Uniyal · Product manager</span>
+  <span><a href="https://www.linkedin.com/in/tarun-uniyal-pm">LinkedIn</a> · <a href="mailto:tarununpro@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>

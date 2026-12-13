@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance and health · Portfolio · Tarun Uniyal</title>
+<meta name="description" content="Athlete management from training operations to a separate centre product with role-specific workflows and private support.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="mark" href="index.html" aria-label="Tarun Uniyal, home"><img src="assets/logo-mark.png" alt="TU monogram"></a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" aria-current="page">Portfolio</a>
+    <a href="about.html">About</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap case-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="portfolio.html#work">Portfolio</a> / <span aria-current="page">05 Performance and health</span></nav>
+  <div class="hero" style="padding-top:40px">
+    <div><h1 class="page">Connect the work around an athlete. Protect what is private.</h1><p class="lede">I took athlete management from sessions and attendance toward a separate, health-centred product for high-performance centres. The work joins daily operations with specialist support while keeping identity, access and clinical decisions explicit.</p></div>
+    <div class="panel sand"><img src="assets/ill-athlete.svg" alt="Performance observations and training load share a view while private support keeps an access boundary." width="400" height="260"></div>
+  </div>
+  <dl class="glance"><div><dt>For</dt><dd>Centre administrators, coaches, specialists, athletes and team managers</dd></div><div><dt>Problem</dt><dd>Clashing sessions, untraceable attendance and sensitive information that is difficult to share safely</dd></div><div><dt>My role</dt><dd>Defined the separate product, its journeys and build-level requirements</dd></div></dl>
+  <div class="nums case-numbers" style="--count:2" aria-label="Confirmed scope"><div><div class="v">12</div><div class="l">User types in the standalone product</div></div><div><div class="v">90</div><div class="l">Mapped user stories</div></div></div>
+  <section aria-labelledby="first-release"><div class="sec-head"><h2 id="first-release">Make the daily operating loop work first.</h2></div>
+    <table class="t"><caption class="sr-only">First-release scope and subsequent choices</caption><tbody><tr><th scope="row">Considered</th><td>Onboarding, access, profiles, programmes, attendance, dashboards, wellness, injury, tests, load, mobile apps, wearables and prediction.</td></tr><tr class="mvp"><th scope="row">First release</th><td>Sign-up, profiles and registration, coach and institution management, invitation flows, programmes, sessions, attendance, a basic dashboard, scoped access and export.</td></tr><tr><th scope="row">Cut or deferred</th><td>Deeper psychology, medical records, nutrition and sports science until the operating loop worked.</td></tr><tr><th scope="row">Next</th><td>Wellness and readiness, injury and return to play, testing and benchmarks, load and squads. Monitoring alerts are held until their rules settle.</td></tr><tr><th scope="row">Later</th><td>Mobile apps, analytics, wearables, deeper medical records, development plans and talent identification.</td></tr><tr><th scope="row">Reversal</th><td>I reversed a medic-only role decision and kept medics and physiotherapists with explicit responsibilities.</td></tr></tbody></table>
+  </section>
+  <section aria-labelledby="growth"><div class="sec-head"><h2 id="growth">How it grew.</h2></div>
+    <ul class="rows"><li><span class="k">Platform operations</span><span>The platform module manages academies, training groups, programmes, sessions and attendance. It consumes identities from the platform core rather than creating users.</span></li><li><span class="k">Separate centre product</span><span>High-performance centres need their own identity, onboarding, organisations and access model. The standalone product stays separate; platform integration comes later.</span></li><li><span class="k">Specialist journeys</span><span>Monitoring, injury, return to play, nutrition, psychology and sports science add their own flows. The user-story map connects the work to the athlete journey and records specification depth.</span></li></ul>
+  </section>
+  <section aria-labelledby="decisions"><div class="sec-head"><h2 id="decisions">The calls that shaped the product.</h2></div>
+    <div class="case-decisions"><div class="split"><div class="eyebrow">Scope</div><div><h3>Keep the module and the separate product distinct.</h3><p>The platform module assigns existing people into operations. The standalone centre product owns its own onboarding and roles. Mixing the scopes would hide a dependency on identity that the separate product does not have.</p></div></div><div class="split"><div class="eyebrow">Privacy</div><div><h3>Access is an input to the session model.</h3><p>Psychology sessions stay private. Rehabilitation became a distinct session type created by medical roles, so staff can coordinate it without treating all support as the same kind of record.</p></div></div><div class="split"><div class="eyebrow">Authority</div><div><h3>Record and route. Do not diagnose.</h3><p>Clinicians own clinical lists and decisions. Availability stays separate from an explainable advisory readiness signal, and the system does not automatically clear an athlete.</p></div></div><div class="split"><div class="eyebrow">Research</div><div><h3>Correct the analysis when the source is incomplete.</h3><p>My first gap analysis used a truncated roadmap sample. I corrected it after reading the full source and kept source labels and open decisions attached to the work.</p></div></div></div>
+  </section>
+  <section aria-labelledby="research"><div class="sec-head"><h2 id="research">Design the boundary as carefully as the journey.</h2></div>
+    <p>Market benchmarking shaped the monitoring order. Journey mapping connected requirements to roles and stages. The diagrams below reconstruct the chapter’s boundaries rather than claiming to be original workshop artifacts.</p>
+    <div class="case-figures"><figure style="max-width:400px"><img src="assets/case-athlete-products.svg" alt="The platform module reads core identity, while the standalone product has its own onboarding; integration is later." loading="lazy"><figcaption><b>Fig. 1</b><span>Chapter-based reconstruction of the separate identity models and the planned platform integration.</span></figcaption></figure><figure style="max-width:400px"><img src="assets/case-athlete-readiness.svg" alt="Availability and an advisory readiness signal remain separate; clinical clearance stays with clinicians." loading="lazy"><figcaption><b>Fig. 2</b><span>Chapter-based reconstruction of the distinction between availability, advisory signals and clinical authority.</span></figcaption></figure></div>
+  </section>
+  <section aria-labelledby="outcome"><div class="sec-head"><h2 id="outcome">What is true today.</h2></div>
+    <div class="callout"><b>Today</b><span>The platform module is in its second phase, introducing assessment. The standalone product covers twelve user types, with ninety mapped user stories, requirements and acceptance tests.</span></div><div class="callout"><b>Flow testing</b><span>I built working screens with AI-assisted tools to test flows with stakeholders, then wrote requirements from what survived. That does not establish a measured health outcome.</span></div><div class="callout"><b>Open boundary</b><span>Standalone integration is for later. The athlete record, training-group naming and support-staff taxonomy need agreement; the chapter records conflicting descriptions of the platform’s booking connection.</span></div>
+  </section>
+  <section aria-labelledby="reflection"><div class="sec-head"><h2 id="reflection">What I would do differently.</h2></div>
+    <ol class="rows"><li><span class="k">01</span><span>Define the access model before the first screen. Privacy and staff visibility changed the data model more than once.</span></li><li><span class="k">02</span><span>Read the complete source before writing a gap analysis, and keep a source label on every claim.</span></li><li><span class="k">03</span><span>Bring clinicians into the work earlier to shorten the review loop.</span></li><li><span class="k">04</span><span>Write the conflict list before choosing a role model, instead of discovering the distinction after merging roles.</span></li></ol>
+    <nav class="case-nav" aria-label="More case studies"><a href="case-tournaments.html">← Competition engine</a><a href="portfolio.html#work">All work</a><a href="case-team-prep.html">Free-tier on-ramp →</a></nav>
+  </section>
+</div><div class="band"><div class="wrap">
+  <img src="assets/logo-mark-light.png" alt="">
+  <h2>Working on something with many moving parts? Let's talk.</h2>
+  <a class="btn" href="mailto:tarununpro@gmail.com">Say hello</a>
+</div></div>
+</main>
+<footer class="site"><div class="wrap">
+  <span>Tarun Uniyal · Product manager</span>
+  <span><a href="https://www.linkedin.com/in/tarun-uniyal-pm">LinkedIn</a> · <a href="mailto:tarununpro@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>

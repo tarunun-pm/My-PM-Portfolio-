@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free-tier on-ramp · Portfolio · Tarun Uniyal</title>
+<meta name="description" content="A free athlete repository gives departments useful planning tools before a proposed handoff to an external games system.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="mark" href="index.html" aria-label="Tarun Uniyal, home"><img src="assets/logo-mark.png" alt="TU monogram"></a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" aria-current="page">Portfolio</a>
+    <a href="about.html">About</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap case-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="portfolio.html#work">Portfolio</a> / <span aria-current="page">06 Free-tier on-ramp</span></nav>
+  <div class="hero" style="padding-top:40px">
+    <div><h1 class="page">Earn the upload before asking for the sale.</h1><p class="lede">I designed and built a free tool that lets a state maintain its own athlete repository and prepare trial shortlists. It solves the work before an event, with the hypothesis that useful free value can open the conversation about paid modules.</p></div>
+    <div class="panel sand"><img src="assets/ill-teamprep.svg" alt="An uploaded roster becomes a shortlist before a separate, planned handoff to an external system." width="400" height="260"></div>
+  </div>
+  <dl class="glance"><div><dt>For</dt><dd>Department administrators, federations and scoped stakeholders</dd></div><div><dt>Problem</dt><dd>Athlete data rebuilt in a hurry before each event</dd></div><div><dt>My role</dt><dd>Built team prep and defined its proposed external interface</dd></div></dl>
+  <div class="nums case-numbers" style="--count:1" aria-label="Confirmed scope"><div><div class="v">&gt;5</div><div class="l">States onboarded</div></div></div>
+  <section aria-labelledby="first-release"><div class="sec-head"><h2 id="first-release">The dashboard earns the data upload.</h2></div>
+    <table class="t"><caption class="sr-only">First-release scope and subsequent choices</caption><tbody><tr><th scope="row">Considered</th><td>Activation, upload, identity, duplicate flags, dashboard, claims and consent, federation access, institutions, data reuse and lineage.</td></tr><tr class="mvp"><th scope="row">First release</th><td>State activation, the template and upload specification, error reports and upload logs, stable identity, conflict flags, the dashboard and athlete list, invitation, claim and consent.</td></tr><tr><th scope="row">Cut or deferred</th><td>Grants and budget flows moved to another module to avoid building twice. Quota-limited nomination stays in the external games system.</td></tr><tr><th scope="row">Next</th><td>Federation-scoped uploads, stakeholder access, institutions and claims, controlled reuse, verification and the shortlist handoff.</td></tr><tr><th scope="row">Later</th><td>Source health, lineage, conflict routing, reversible identity matching, aggregates, analytics and paid-module conversion.</td></tr><tr><th scope="row">Override</th><td>Messaging-channel registration starts earlier because of its lead time, even though invitations arrive later.</td></tr></tbody></table>
+  </section>
+  <section aria-labelledby="growth"><div class="sec-head"><h2 id="growth">How it grew.</h2></div>
+    <ul class="rows"><li><span class="k">Give the state a useful view</span><span>Activation, validated upload, district views and an athlete list provide value before a connection to another system exists. Corrections arrive by re-upload.</span></li><li><span class="k">Build a preparation pipeline</span><span>Level of player, training location and shortlists help teams prepare ahead of nomination. The repository retains a wider long list than the final nominated subset.</span></li><li><span class="k">Replace fixed roles with grants</span><span>A stakeholder meeting showed that organisation names did not predict capabilities. Explicit resource and action grants replaced hardcoded assumptions.</span></li></ul>
+  </section>
+  <section aria-labelledby="decisions"><div class="sec-head"><h2 id="decisions">The calls that shaped the product.</h2></div>
+    <div class="case-decisions"><div class="split"><div class="eyebrow">Distribution</div><div><h3>Give value before a paid relationship.</h3><p>The free repository addresses an event-driven data problem. Paid conversion is the hypothesis, not an outcome the chapter demonstrates.</p></div></div><div class="split"><div class="eyebrow">Access</div><div><h3>A grant comes before a credential.</h3><p>The master admin sets a feature ceiling; a state delegates subsets. Organisation types can pre-fill a grant, but they do not silently confer capability.</p></div></div><div class="split"><div class="eyebrow">Handoff</div><div><h3>Choose ETL without claiming an agreed contract.</h3><p>Extract, transform and load keeps the repository independent and the transform traceable. The direction is decided; field mapping and the receiving contract still need confirmation.</p></div></div><div class="split"><div class="eyebrow">Ownership</div><div><h3>Prepare the long list; do not nominate it.</h3><p>Games management is an external product with another owner. Team prep owns the repository and proposed interface. Nomination, quota enforcement and final acceptance remain with that system.</p></div></div></div>
+  </section>
+  <section aria-labelledby="research"><div class="sec-head"><h2 id="research">The boundary matters before the load exists.</h2></div>
+    <p>I studied the receiving system before designing the handoff. Its late bulk intake and wide registration record made a narrow repository and explicit transform important. The receiving workflow remains outside my ownership.</p>
+    <div class="case-figures"><figure style="max-width:400px"><img src="assets/case-team-prep-handoff.svg" alt="A state repository reaches a transform and proposed intake; the external games system owns nomination and acceptance." loading="lazy"><figcaption><b>Fig. 1</b><span>Chapter-based reconstruction of the chosen ETL direction, with the receiving contract explicitly unconfirmed.</span></figcaption></figure><figure style="max-width:400px"><img src="assets/case-team-prep-grants.svg" alt="A state delegates a subset of its feature ceiling; an organisation name alone grants no capabilities." loading="lazy"><figcaption><b>Fig. 2</b><span>Chapter-based reconstruction of subtractive delegation and grant-before-credential ordering.</span></figcaption></figure></div>
+  </section>
+  <section aria-labelledby="outcome"><div class="sec-head"><h2 id="outcome">What is true today.</h2></div>
+    <div class="callout"><b>Today</b><span>The tool is live on the company website with more than five states onboarded.</span></div><div class="callout"><b>Planned link</b><span>Field-level mapping with games management is not confirmed. The proposed load rules include stable source IDs, repeatable batches, reject reports and reconciliation; they are not an agreed integration.</span></div><div class="callout"><b>Measurement</b><span>The line between free value and paid conversion is still open. Onboarding is evidence of use, not proof of conversion.</span></div><div class="callout"><b>Open boundary</b><span>District-list ownership, load permissions, existing-record conflicts and consent for minors need agreement. Earlier funding work also needs to stay distinct from the later decision to move grants to another module.</span></div>
+  </section>
+  <section aria-labelledby="reflection"><div class="sec-head"><h2 id="reflection">What I would do differently.</h2></div>
+    <ol class="rows"><li><span class="k">01</span><span>Define the free line and conversion measure before building. A useful free tool still needs a testable commercial hypothesis.</span></li><li><span class="k">02</span><span>Settle district-list ownership early instead of rediscovering the same data-governance problem.</span></li><li><span class="k">03</span><span>Test the permission model with more organisations before fixing organisation types in code.</span></li><li><span class="k">04</span><span>Write the external handoff contract in parallel with the repository, not after it exists.</span></li></ol>
+    <nav class="case-nav" aria-label="More case studies"><a href="case-athlete.html">← Performance and health</a><a href="portfolio.html#work">All work</a><span></span></nav>
+  </section>
+</div><div class="band"><div class="wrap">
+  <img src="assets/logo-mark-light.png" alt="">
+  <h2>Working on something with many moving parts? Let's talk.</h2>
+  <a class="btn" href="mailto:tarununpro@gmail.com">Say hello</a>
+</div></div>
+</main>
+<footer class="site"><div class="wrap">
+  <span>Tarun Uniyal · Product manager</span>
+  <span><a href="https://www.linkedin.com/in/tarun-uniyal-pm">LinkedIn</a> · <a href="mailto:tarununpro@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>

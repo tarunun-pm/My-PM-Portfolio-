@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking · Portfolio · Tarun Uniyal</title>
+<meta name="description" content="Case study: reservations for shared physical spaces, from paper registers to four government deployments.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="mark" href="index.html" aria-label="Tarun Uniyal, home"><img src="assets/logo-mark.png" alt="TU monogram"></a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" aria-current="page">Portfolio</a>
+    <a href="about.html">About</a>
+  </nav>
+</div></header>
+<main id="main">
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="portfolio.html#work">Portfolio</a> / <span aria-current="page">02 Booking</span></nav>
+
+  <div class="hero" style="padding-top:40px">
+    <div>
+      <h1 class="page" style="max-width:12em">Booking: from paper registers to four deployments.</h1>
+      <p class="lede">I took reservations for shared physical spaces from nothing to a live product, then grew it from basic slots into policy-driven refunds, subscriptions and enquiries.</p>
+    </div>
+    <div class="panel sand"><img src="assets/ill-booking.svg" alt="A weekly slot grid with booked slots and one selected slot"></div>
+  </div>
+
+  <dl class="glance">
+    <div><dt>For</dt><dd>Operators, end users, client administrators</dd></div>
+    <div><dt>Problem</dt><dd>Paper, phone calls, double bookings</dd></div>
+    <div><dt>My role</dt><dd>Product owner from the first version</dd></div>
+  </dl>
+
+  <div class="nums" style="border-top:0">
+    <div><div class="v">160+</div><div class="l">Sites activated</div></div>
+    <div><div class="v">30+</div><div class="l">Activities running</div></div>
+    <div><div class="v">1,500+</div><div class="l">Zones running</div></div>
+    <div><div class="v">0</div><div class="l">Platform fee at present</div></div>
+  </div>
+
+  <section aria-labelledby="mvp">
+    <div class="sec-head"><h2 id="mvp">0 → 1: The smallest loop that replaces paper.</h2></div>
+    <table class="t"><tbody>
+      <tr><td>Considered</td><td>Slots, online payment, subscriptions, dynamic pricing, waitlists, group bookings, pay at venue, refunds and policy, payment dashboard, enterprise enquiries, slot blocking</td></tr>
+      <tr class="mvp"><td>First release</td><td>Slot creation with conflict checks, search, online payment, receipt, booking history, role-based access</td></tr>
+      <tr><td>Cut or deferred</td><td>Pay at venue (it broke reconciliation); waitlists; group bookings; dynamic pricing</td></tr>
+      <tr><td>Next</td><td>Subscriptions alongside per-day booking; policy and refund; payment dashboard</td></tr>
+      <tr><td>Later</td><td>Enterprise enquiries; slot blocking by hierarchy; alternate-slot suggestions</td></tr>
+      <tr><td>Override</td><td>One client needed address and certificate verification before booking. I pulled it forward and kept it configurable.</td></tr>
+    </tbody></table>
+  </section>
+
+  <section aria-labelledby="grow">
+    <div class="sec-head"><h2 id="grow">1 → N: How it grew.</h2></div>
+    <div class="panel"><img src="assets/ill-versions.svg" alt="Three versions on a timeline: V1 slots, payment, receipts and history; V2 subscriptions and reports; V3 multi-day slots, blocking and booking-native price"></div>
+    <p style="margin-top:24px">Current clients run a hybrid of day-basis and subscription booking, with a payment gateway configured per venue. The core stays the same; the differences are configuration.</p>
+  </section>
+
+  <section aria-labelledby="dec">
+    <div class="sec-head"><h2 id="dec">Four calls that shaped the product.</h2></div>
+    <div class="split"><div class="eyebrow">Ownership</div><div><h3>Booking owns price and capacity.</h3><p style="margin-top:8px">A space's physical size does not decide how many people a slot sells. The shared registry owns geography only, which removes a false dependency.</p></div></div>
+    <div class="split" style="margin-top:32px"><div class="eyebrow">Policy</div><div><h3>Forward-only, with a frozen snapshot.</h3><p style="margin-top:8px">Nothing at cancellation time re-reads the live policy, so a customer is never surprised by a later edit.</p></div></div>
+    <div class="split" style="margin-top:32px"><div class="eyebrow">Refunds</div><div><h3>Computed, never typed.</h3><p style="margin-top:8px">Refunds run automatically by default, with admin approval as an exception gate. People decide whether, never how much.</p></div></div>
+    <div class="split" style="margin-top:32px"><div class="eyebrow">Scope</div><div><h3>Enterprise booking is an enquiry channel.</h3><p style="margin-top:8px">Negotiated deals do not fit a cart. Treating them as enquiries changed nothing in the existing cart, slots or refunds.</p></div></div>
+  </section>
+
+  <section aria-labelledby="res">
+    <div class="sec-head"><h2 id="res">Drawn in three lanes before it was built.</h2></div>
+    <figure style="max-width:680px"><img src="assets/research-booking-crop.svg" alt="Booking flow in three swimlanes: end user, venue manager and admin" loading="lazy">
+      <figcaption><b>Fig. 1</b><span>The booking flow for the end user, the venue manager and the admin. Drawing the lanes side by side shows where one user's action changes what another sees.</span></figcaption></figure>
+    <figure style="max-width:770px"><img src="assets/research-discovery-crop.svg" alt="Discovery board with user needs, backend needs, use cases and open questions" loading="lazy">
+      <figcaption><b>Fig. 2</b><span>The discovery board that came first: needs by role, use cases, and open questions kept next to the work.</span></figcaption></figure>
+  </section>
+
+  <section aria-labelledby="out">
+    <div class="sec-head"><h2 id="out">What is true today.</h2></div>
+    <div class="callout"><b>Status</b><span>Live in four government deployments. The platform charges no fee at present.</span></div>
+    <div class="callout"><b>Watch</b><span>Refund ownership is an interim decision, because no finance module exists yet.</span></div>
+  </section>
+
+  <section aria-labelledby="diff">
+    <div class="sec-head"><h2 id="diff">What I would do differently.</h2></div>
+    <ol class="rows">
+      <li><span class="k">01</span><span>Design the hold and atomic capacity earlier. A "locked" state was named before it was designed, and overbooking under concurrency stayed a known issue.</span></li>
+      <li><span class="k">02</span><span>Bring finance in early, so refund ownership is not an interim call.</span></li>
+      <li><span class="k">03</span><span>Keep documents in step with decisions. An older overview still disagrees with the current version on who owns price and capacity.</span></li>
+    </ol>
+    <nav class="case-nav" aria-label="More case studies"><a href="case-registry.html">← Shared location registry</a><a href="portfolio.html#work">All work</a><a href="case-ticketing.html">Ticketing →</a></nav>
+  </section>
+</div>
+<div class="band"><div class="wrap">
+  <img src="assets/logo-mark-light.png" alt="">
+  <h2>Working on something with many moving parts? Let's talk.</h2>
+  <a class="btn" href="mailto:tarununpro@gmail.com">Say hello</a>
+</div></div>
+</main>
+<footer class="site"><div class="wrap">
+  <span>Tarun Uniyal · Product manager</span>
+  <span><a href="https://www.linkedin.com/in/tarun-uniyal-pm">LinkedIn</a> · <a href="mailto:tarununpro@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>

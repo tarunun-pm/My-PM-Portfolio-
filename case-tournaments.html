@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competition engine · Portfolio · Tarun Uniyal</title>
+<meta name="description" content="A nature-first scoring model separates measured quantities from how they compose into results.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="mark" href="index.html" aria-label="Tarun Uniyal, home"><img src="assets/logo-mark.png" alt="TU monogram"></a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" aria-current="page">Portfolio</a>
+    <a href="about.html">About</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap case-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="portfolio.html#work">Portfolio</a> / <span aria-current="page">04 Competition engine</span></nav>
+  <div class="hero" style="padding-top:40px">
+    <div><h1 class="page">Model how a sport produces a result.</h1><p class="lede">The existing tournament module runs many sports, but cannot express their units and scoring logic. I designed the next model around what a sport measures and how that becomes a result, rather than squeezing every sport into a convenient template.</p></div>
+    <div class="panel sand"><img src="assets/ill-tournament.svg" alt="An elimination bracket connects participants through rounds to a final result." width="400" height="260"></div>
+  </div>
+  <dl class="glance"><div><dt>For</dt><dd>Tournament administrators, scorers, participants and coaches</dd></div><div><dt>Problem</dt><dd>A delivered competition module without unit-aware scoring logic</dd></div><div><dt>My role</dt><dd>Designed the next model and its competition-data strategy</dd></div></dl>
+  <div class="nums case-numbers" style="--count:3" aria-label="Confirmed scope"><div><div class="v">20+</div><div class="l">Sports in the existing module</div></div><div><div class="v">3</div><div class="l">Formats in the existing module</div></div><div><div class="v">40+</div><div class="l">Sports covered by the new model</div></div></div>
+  <section aria-labelledby="first-release"><div class="sec-head"><h2 id="first-release">Build the competition base before widening the rules.</h2></div>
+    <table class="t"><caption class="sr-only">First-release scope and subsequent choices</caption><tbody><tr><th scope="row">Considered</th><td>Tournament setup, formats, draws, seeding, scheduling, rosters, scoring, results, certificates, rankings, seasons and restrictions.</td></tr><tr class="mvp"><th scope="row">First release</th><td>Event and tournament creation, the sport and discipline cascade, formats, draw and bracket generation, and scheduling linked to venues.</td></tr><tr><th scope="row">Cut or deferred</th><td>The template-first scoring model was replaced. Ranking criteria, levels, seasons, divisions and restrictions wait for real tournament data.</td></tr><tr><th scope="row">Next</th><td>Roster management, the scheduling engine, scoring and results, certificates and tournament access control.</td></tr><tr><th scope="row">Later</th><td>Ranking and rating systems, judged sports and the analytics layer.</td></tr><tr><th scope="row">Override</th><td>The scoring restart was a quality decision. No date-driven override is recorded.</td></tr></tbody></table>
+  </section>
+  <section aria-labelledby="growth"><div class="sec-head"><h2 id="growth">How it grew.</h2></div>
+    <ul class="rows"><li><span class="k">Competition flow</span><span>Draws, scheduling, matches and results provide the base. Publishing a draw generates matches and unlocks scheduling.</span></li><li><span class="k">Format coverage</span><span>Format specifications cover groups, qualification, elimination, seeding, byes and field events with heats and leaderboards.</span></li><li><span class="k">Reusable sport configuration</span><span>The sports library supplies controlled choices. Nature, template parameters and tiebreak choices express the differences between sports.</span></li></ul>
+  </section>
+  <section aria-labelledby="decisions"><div class="sec-head"><h2 id="decisions">The calls that shaped the product.</h2></div>
+    <div class="case-decisions"><div class="split"><div class="eyebrow">The restart</div><div><h3>Nature is the root. A template sits below it.</h3><p>The earlier design used football tiebreaker language and had no home for format legality. I discarded it. What is measured and how it composes must vary independently.</p></div></div><div class="split"><div class="eyebrow">Validity</div><div><h3>Derive the constraints instead of declaring them twice.</h3><p>The nature model determines comparison direction, participant structure, legal formats and meaningful tiebreakers. A legality matrix stops impossible combinations before a competition is configured.</p></div></div><div class="split"><div class="eyebrow">History</div><div><h3>Freeze sport truth at the event.</h3><p>A sport-library edit must not rewrite scored matches. The nature is snapshotted at creation, and a published draw cannot change underneath scheduling.</p></div></div><div class="split"><div class="eyebrow">Data quality</div><div><h3>Deterministic rules come before predictions.</h3><p>Preserve raw results, units and direction. Derive analytics within comparable cohorts. The data strategy is a plan: no model has been trained, and the required data volume does not yet exist.</p></div></div></div>
+  </section>
+  <section aria-labelledby="research"><div class="sec-head"><h2 id="research">Research the flow and the resource conflicts.</h2></div>
+    <p>I worked through event setup, draws, wireframes and scheduling on a research board. Scheduling became a resource-allocation problem: use zones, check participant conflicts and allow travel buffers.</p>
+    <div class="case-figures case-figures-wide"><figure style="max-width:1195px"><img src="assets/flow-tournament.png" alt="Event setup connects organisation, tournament configuration, venues, sports entries, rosters and draws." loading="lazy"><figcaption><b>Fig. 1</b><span>The chapter’s event-setup flow puts venue selection, entries, rosters and draw creation on the same path.</span></figcaption></figure><figure style="max-width:400px"><img src="assets/case-tournaments-nature.svg" alt="Measured quantity and composition define a scoring nature; its template drives a typed result." loading="lazy"><figcaption><b>Fig. 2</b><span>Chapter-based reconstruction of Scoring Nature, separating measured quantity from composition.</span></figcaption></figure></div>
+  </section>
+  <section aria-labelledby="outcome"><div class="sec-head"><h2 id="outcome">What is true today.</h2></div>
+    <div class="callout"><b>Today</b><span>The existing module runs more than twenty sports across three formats. The next model is specified and has been explored through working screens; its library covers more than forty sports with unit-aware rules such as sets and halves.</span></div><div class="callout"><b>Data strategy</b><span>The chapter defines raw results, normalised cohorts and carefully derived indicators. Analytics precede prediction; the plan is not evidence of a trained model.</span></div><div class="callout"><b>Planned links</b><span>Games management is an external product owned by another person. Its results contract is not written, and the athlete-data contract also needs agreement. Tournament reservations in booking remain contested.</span></div>
+  </section>
+  <section aria-labelledby="reflection"><div class="sec-head"><h2 id="reflection">What I would do differently.</h2></div>
+    <ol class="rows"><li><span class="k">01</span><span>Test the taxonomy with federation reviewers before locking it. Judged sports and set-play exposed gaps late.</span></li><li><span class="k">02</span><span>Close bracket-reset, tiebreaker and qualifier-count edge cases before build.</span></li><li><span class="k">03</span><span>Write the incoming athlete and outgoing results contracts earlier.</span></li><li><span class="k">04</span><span>Measure data quality from the first event, before discussing prediction models.</span></li></ol>
+    <nav class="case-nav" aria-label="More case studies"><a href="case-ticketing.html">← Ticketing</a><a href="portfolio.html#work">All work</a><a href="case-athlete.html">Performance and health →</a></nav>
+  </section>
+</div><div class="band"><div class="wrap">
+  <img src="assets/logo-mark-light.png" alt="">
+  <h2>Working on something with many moving parts? Let's talk.</h2>
+  <a class="btn" href="mailto:tarununpro@gmail.com">Say hello</a>
+</div></div>
+</main>
+<footer class="site"><div class="wrap">
+  <span>Tarun Uniyal · Product manager</span>
+  <span><a href="https://www.linkedin.com/in/tarun-uniyal-pm">LinkedIn</a> · <a href="mailto:tarununpro@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>

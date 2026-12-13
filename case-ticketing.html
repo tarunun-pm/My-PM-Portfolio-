@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticketing · Portfolio · Tarun Uniyal</title>
+<meta name="description" content="Event ticketing from online purchase to QR entry, with clear permissions and an auditable scan record.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="mark" href="index.html" aria-label="Tarun Uniyal, home"><img src="assets/logo-mark.png" alt="TU monogram"></a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" aria-current="page">Portfolio</a>
+    <a href="about.html">About</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap case-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="portfolio.html#work">Portfolio</a> / <span aria-current="page">03 Ticketing</span></nav>
+  <div class="hero" style="padding-top:40px">
+    <div><h1 class="page">A ticket is a promise at the gate.</h1><p class="lede">I built event ticketing around the shortest loop that replaces paper passes: create an event, sell online, issue a QR, validate entry and report. The same core serves different events through configuration.</p></div>
+    <div class="panel sand"><img src="assets/ill-ticketing.svg" alt="An event ticket separates admission details from a unique QR used for entry validation." width="400" height="260"></div>
+  </div>
+  <dl class="glance"><div><dt>For</dt><dd>Event organisers, entry staff, finance teams and attendees</dd></div><div><dt>Problem</dt><dd>Manual sales and passes without a reliable payment or entry record</dd></div><div><dt>My role</dt><dd>Delivered the product and trained clients and their staff</dd></div></dl>
+  <div class="nums case-numbers" style="--count:1" aria-label="Confirmed scope"><div><div class="v">2</div><div class="l">States using the core</div></div></div>
+  <section aria-labelledby="first-release"><div class="sec-head"><h2 id="first-release">Replace paper from purchase to entry.</h2></div>
+    <table class="t"><caption class="sr-only">First-release scope and subsequent choices</caption><tbody><tr><th scope="row">Considered</th><td>Event setup, ticket inventory, online sales, QR validation, reports, seat maps, promotional codes, allocations, refunds, passes and offline scanning.</td></tr><tr class="mvp"><th scope="row">First release</th><td>Event setup, categories, inventory, pricing, online payment, QR generation, gate validation, reports and exports.</td></tr><tr><th scope="row">Cut or deferred</th><td>Seat maps, reserved seating, promotional codes, transfers and offline scanning.</td></tr><tr><th scope="row">Next</th><td>Reserved seating, discounts, bulk and corporate allocations, cancellation and refund workflows.</td></tr><tr><th scope="row">Later</th><td>Dynamic pricing, season passes, loyalty, offline validation and a mobile scanner.</td></tr></tbody></table>
+  </section>
+  <section aria-labelledby="growth"><div class="sec-head"><h2 id="growth">How it grew.</h2></div>
+    <ul class="rows"><li><span class="k">Keep the core</span><span>Sales, payment, ticket generation and gate validation stay the same across deployments.</span></li><li><span class="k">Configure the event</span><span>Each client supplies its own events, categories and scoped roles.</span></li><li><span class="k">Train the operators</span><span>Delivery included training the client and the staff who run events. A further state deployment is upcoming.</span></li></ul>
+  </section>
+  <section aria-labelledby="decisions"><div class="sec-head"><h2 id="decisions">The calls that shaped the product.</h2></div>
+    <div class="case-decisions"><div class="split"><div class="eyebrow">Domain</div><div><h3>Admission is different from reserving a venue.</h3><p>I kept ticketing separate from booking. Similar fields such as venue, capacity and price do not make their buyers, lifecycles or rules the same.</p></div></div><div class="split"><div class="eyebrow">Entry</div><div><h3>Reject reuse and keep the scan history.</h3><p>A ticket belongs to its event. Validation considers timing and prior use; rejected scans belong in the audit record too. Simultaneous scanners must not admit the same ticket twice.</p></div></div><div class="split"><div class="eyebrow">Access</div><div><h3>Permission and event scope must both agree.</h3><p>A role describes allowed actions; event scope describes where they apply. Scanning a ticket and exporting payment data are separate permissions, rather than side effects of being able to view a page.</p></div></div><div class="split"><div class="eyebrow">Changes</div><div><h3>Do not offer silent booking edits.</h3><p>The release treats bookings as immutable until a modification and refund flow exists. Cancellation and refund remain work to close, rather than powers an administrator can assume.</p></div></div></div>
+  </section>
+  <section aria-labelledby="research"><div class="sec-head"><h2 id="research">Test the permission and failure paths.</h2></div>
+    <p>I wrote down delayed payment callbacks, failed ticket generation, duplicate scans and weak connectivity before building. The chapter also identifies a gap when a sold zone becomes unavailable.</p>
+    <div class="case-figures"><figure style="max-width:400px"><img src="assets/case-ticketing-access.svg" alt="Effective access is the intersection of the actions in a role and the events in scope." loading="lazy"><figcaption><b>Fig. 1</b><span>Chapter-based reconstruction of role and event scope as independent limits on access.</span></figcaption></figure><figure style="max-width:400px"><img src="assets/case-ticketing-entry.svg" alt="Payment leads to a ticket and an entry check; an allow or reject result always creates a scan log." loading="lazy"><figcaption><b>Fig. 2</b><span>Chapter-based reconstruction of the purchase-to-entry loop and its audit record.</span></figcaption></figure></div>
+  </section>
+  <section aria-labelledby="outcome"><div class="sec-head"><h2 id="outcome">What is true today.</h2></div>
+    <div class="callout"><b>Today</b><span>The product is deployed in two states, and each deployment has run sports events. A third state is upcoming.</span></div><div class="callout"><b>Measurement</b><span>Outcome metrics were not measured. The engagement covered product delivery and client and staff training.</span></div><div class="callout"><b>Open boundary</b><span>Event ownership needs agreement with the platform core. Offline scanning and the sold-zone disable response remain gaps; a tournament schedule link is not confirmed.</span></div>
+  </section>
+  <section aria-labelledby="reflection"><div class="sec-head"><h2 id="reflection">What I would do differently.</h2></div>
+    <ol class="rows"><li><span class="k">01</span><span>Design cancellation and refunds earlier. Immutable bookings protected the first release, but they do not remove the need for a change path.</span></li><li><span class="k">02</span><span>Design the offline sync model earlier for venues with weak connectivity.</span></li><li><span class="k">03</span><span>Agree who owns an event with the platform team before building the event flow.</span></li></ol>
+    <nav class="case-nav" aria-label="More case studies"><a href="case-booking.html">← Booking</a><a href="portfolio.html#work">All work</a><a href="case-tournaments.html">Competition engine →</a></nav>
+  </section>
+</div><div class="band"><div class="wrap">
+  <img src="assets/logo-mark-light.png" alt="">
+  <h2>Working on something with many moving parts? Let's talk.</h2>
+  <a class="btn" href="mailto:tarununpro@gmail.com">Say hello</a>
+</div></div>
+</main>
+<footer class="site"><div class="wrap">
+  <span>Tarun Uniyal · Product manager</span>
+  <span><a href="https://www.linkedin.com/in/tarun-uniyal-pm">LinkedIn</a> · <a href="mailto:tarununpro@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>
