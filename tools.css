@@ -1,0 +1,19 @@
+/* tools: moving strip plus grouped list */
+.marquee{position:relative;overflow:hidden;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:22px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:marquee 70s linear infinite}
+.marquee:hover .marquee-track,.marquee:focus-within .marquee-track,.marquee.paused .marquee-track{animation-play-state:paused}
+.marquee ul{display:flex;list-style:none;margin:0;padding:0}
+.marquee li{font:300 clamp(26px,3vw,40px)/1 var(--serif);letter-spacing:-.01em;padding:0 30px;white-space:nowrap;position:relative}
+.marquee li:after{content:"";position:absolute;right:-3px;top:52%;width:6px;height:6px;background:var(--forest)}
+.pause{display:block;margin:12px 0 0 auto;font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;background:var(--paper);border:1px solid var(--rule);padding:8px 12px;cursor:pointer;color:var(--ink)}
+.pause:hover{background:var(--forest);color:#fff;border-color:var(--forest)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.tools-rows{margin-top:32px}
+.tools-rows .use{display:block;color:var(--grey);font-size:15px;margin-top:4px}
+@media(prefers-reduced-motion:reduce){.marquee{-webkit-mask-image:none;mask-image:none}.marquee-track{animation:none!important;width:auto}.marquee ul{flex-wrap:wrap}.marquee ul[aria-hidden]{display:none}.pause{display:none}}
+
+.marquee li{display:flex;align-items:center;gap:14px}
+.marquee li img{height:30px;width:auto;max-width:38px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px 22px}
+.chip{display:inline-flex;align-items:center;gap:9px;font-size:17px}
+.chip img{height:20px;width:auto;max-width:26px;display:block}
